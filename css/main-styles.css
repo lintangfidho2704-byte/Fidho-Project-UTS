@@ -1,0 +1,229 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+body { 
+    background-color: rgb(162, 168, 211);
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* Header */
+header {    
+    position: absolute;
+    display: flex;
+    justify-content: space-around;
+    top: 5%;
+    left: 50%;
+    width: 70%;
+    height: 7%;
+    border-radius: 3px;
+    transform: translate(-50%, -50%);
+    background-color: rgba(17, 63, 103, 0.9);
+    box-shadow: 0px 0px 10px rgb(0, 0, 0);
+}
+
+header:hover {
+    background-color: rgba(17, 63, 103, 1);
+    box-shadow: 0px 0px 30px rgb(0, 0, 0);
+    transition: 300ms;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.logo h1 {
+    color: white;
+}
+
+.logo span {
+    color: orange;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    margin: 4%;
+}
+
+.navbar {
+    display: flex;
+    margin: 0.5%;
+}
+
+.navbar ol {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar li {
+    list-style: none;
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+.navbar li:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.navbar li a:hover {
+    color: orange;
+    transition: 300ms;
+}
+
+.section {
+    margin-top:6%;
+    margin-bottom: 5%;
+}
+
+h1 {
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+.store {
+    display: grid;
+    grid-template-columns: repeat(3, 378px);
+    gap: 25px;
+    justify-content: center;
+}
+
+.card {
+    background-color: #1b1f23;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 14px rgba(0,0,0,0.6);
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 14px 16px 18px;
+}
+
+.title {
+    color:#66c0f4;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.price {
+    font-size: 15px;
+    color: #66c0f4;
+    font-weight: 500;
+}
+
+.discount {
+    background-color: #4c6b22;
+    color: #c6f673;
+    font-weight: 700;
+    padding: 3px 6px;
+    border-radius: 4px;
+    margin-right: 8px;
+}
+
+.price-old {
+    color: #999;
+    text-decoration: line-through;
+    font-size: 13px;
+}
+
+.add-to-cart {
+    display: none;
+    background-color: #3a6ea5;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    border-top: 1px solid #2c2f35;
+    transition: background-color 0.2s;
+}
+
+.add-to-cart:hover {
+    background-color: #4c8bd8;
+}
+
+.card:hover .add-to-cart {
+    display: block;
+}
+
+  /* Responsive */
+@media (max-width: 1600px) {
+    .store {
+    grid-template-columns: repeat(3, 378px);
+    }
+}
+
+@media (max-width: 1200px) {
+    .store {
+    grid-template-columns: repeat(2, 378px);
+    }
+}
+
+@media (max-width: 800px) {
+    .store {
+    grid-template-columns: repeat(1, 378px);
+    }
+}
+
+@media (max-width: 1200px) {
+    .store {
+    grid-template-columns: repeat(2, 378px);
+    }
+}
+
+@media (max-width: 800px) {
+    .store {
+    grid-template-columns: repeat(1, 378px);
+    }
+}
+
+/*Footer*/
+footer {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgba(0, 0, 0, 0.3);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+    color: white;
+    position: relative;
+    bottom: 0;
+    font-size: 14px;
+}

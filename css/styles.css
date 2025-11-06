@@ -1,0 +1,280 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    font-family: "Inter", sans-serif;
+}
+
+body { 
+    margin: 0%;
+    padding: 0%;
+    background-color: rgb(162, 168, 211);
+    overflow-x: hidden;
+}
+
+
+/* Header */
+header {
+    display: flex;
+    justify-content:space-around;
+    background-color: rgba(17, 63, 103, 0.9);
+    box-shadow: 0px 0px 15px rgb(0, 0, 0);
+}
+
+header:hover {
+    background-color: rgba(17, 63, 103, 1);
+    box-shadow: 0px 0px 30px rgb(0, 0, 0);
+    transform: scale(1.02);
+    transition: 300ms;
+}
+
+.logo {
+    display: flex;
+}
+
+.logo:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.logo h1 {
+    color: white;
+}
+
+.logo span {
+    color: orange;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    margin: 4%;
+}
+
+.navbar {
+    display: flex;
+    margin: 0.5%;
+}
+
+.navbar ol {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.navbar li {
+    list-style: none;
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+.navbar li:hover {
+    transform: scale(1.1);
+    transition: 300ms;
+}
+
+.navbar li a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+}
+
+.navbar li a:hover {
+    color: orange;
+    transition: 300ms;
+}
+
+
+/* Section */
+section {
+    display: flex;
+    justify-content: space-around;
+}
+
+.main {
+    display: flex;
+    flex-direction:column;
+    border: 1%;
+    padding-top: 11%;
+    padding-left: 0%;
+}
+
+.main h1, .main h2, .main h3 {
+    margin: 0%;
+    text-shadow: 0px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.main h1 {
+    font-size: 5em;
+    color: rgb(56, 89, 139)
+}
+
+.main h2 {
+    font-size: 4em;
+    color: rgb(231, 234, 246);
+}
+
+.main h3 {
+    font-size: 2.5em;
+    color: white;
+}
+
+.main span {
+    color: orange;
+}
+
+.main p {
+    color: white;
+    font-size: 1.1em;
+    font-weight: 600;
+
+}
+
+/*Button*/
+.button-main {
+    padding-left: 2%;
+}
+
+.button {
+    line-height: 1;
+    text-decoration: none;
+    display: inline-flex;
+    border: none;
+    cursor: pointer;
+    align-items: center;
+    gap: 0.75rem;
+    background-color: #113f67;
+    color: #fff;
+    border-radius: 10rem;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    padding-left: 20px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    transition: background-color 0.3s;
+}
+
+.button__icon-wrapper {
+    flex-shrink: 0;
+    width: 25px;
+    height: 25px;
+    position: relative;
+    color: var(--clr);
+    background-color: #fff;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    overflow: hidden;
+}
+
+.button:hover {
+    background-color: #000;
+}
+
+.button:hover .button__icon-wrapper {
+    color: #000;
+}
+
+.button__icon-svg--copy {
+    position: absolute;
+    transform: translate(-150%, 150%);
+}
+
+.button:hover .button__icon-svg:first-child {
+    transition: transform 0.3s ease-in-out;
+    transform: translate(150%, -150%);
+}
+
+.button:hover .button__icon-svg--copy {
+    transition: transform 0.3s ease-in-out 0.1s;
+    transform: translate(0);
+}
+
+/*Image Preview*/
+.flip-card {
+    background-color: transparent;
+    width: 378px;
+    perspective: 1000px;
+    font-family: sans-serif;
+    padding-top: 9%;
+    padding-right: 5%;
+    
+}
+
+.flip-card h2 {
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    font-size: 1.2em;
+    font-weight: 500;
+}
+
+.title {
+    font-size: 1.5em;
+    font-weight: 900;
+    text-align: center;
+    margin: 0;
+}
+
+.flip-card-front img {
+    object-fit: cover;
+    width: 378px;
+    border-radius: 5%;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+.flip-card-front, .flip-card-back {
+    box-shadow: 0 8px 14px 0 rgba(0,0,0,0.2);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border: 1px solid rgb(142, 116, 212);
+    border-radius: 1rem;
+}
+
+.flip-card-front {
+    background: linear-gradient(120deg, bisque 60%, rgb(255, 231, 222) 88%,
+    rgb(255, 211, 195) 40%, rgba(255, 127, 80, 0.603) 48%);
+    color: coral;
+}
+
+.flip-card-back {
+    background: linear-gradient(120deg, rgb(17, 63, 103) 30%, coral 88%,
+    bisque 40%, rgb(255, 185, 160) 78%);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+/*Footer*/
+footer {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgba(17, 63, 103, 0.9);
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.25);
+    color: white;
+    position: fixed;
+    bottom: 0;
+    font-size: 14px;
+}
